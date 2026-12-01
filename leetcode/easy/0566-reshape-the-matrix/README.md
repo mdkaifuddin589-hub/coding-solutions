@@ -46,8 +46,8 @@ Output: [[1,2],[3,4]]
 
 **Language:** C  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 15.8 MB (beats 62.23%)  
-**Submitted:** 2026-11-26T09:28:02.442Z  
+**Memory:** 15.8 MB (beats 59.37%)  
+**Submitted:** 2026-12-01T12:25:23.596Z  
 
 ```c
 int** matrixReshape(int** mat, int matSize, int* matColSize, int r, int c, int* returnSize, int** returnColumnSizes) {
@@ -73,6 +73,7 @@ int** matrixReshape(int** mat, int matSize, int* matColSize, int r, int c, int* 
     *returnSize = r;
     return ans;
 }
+
 ```
 
 ---
